@@ -34,7 +34,7 @@ let
   src = fetchFromGitHub {
     owner = "zalanlevai";
     repo = "mutest-rs";
-    rev = "32950a2c6a86fe68a2e6b040b242c03490308074";
+    rev = "2b4abc10358e2bd2fa44e813e36456b08559b373";
     hash = "sha256-/iQc+RVOU0PF/UCVpLfu6/k9ruw3GO6M5LPRgFJ3xxU=";
   };
 in
