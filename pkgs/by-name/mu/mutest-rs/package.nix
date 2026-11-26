@@ -35,7 +35,7 @@ let
     owner = "zalanlevai";
     repo = "mutest-rs";
     rev = "2b4abc10358e2bd2fa44e813e36456b08559b373";
-    hash = "sha256-/iQc+RVOU0PF/UCVpLfu6/k9ruw3GO6M5LPRgFJ3xxU=";
+    hash = "sha256-mvEsrLUM9Py7YyEaRp5n47TkvfxUrFh2Id+5bzGxkbU=";
   };
 in
 
