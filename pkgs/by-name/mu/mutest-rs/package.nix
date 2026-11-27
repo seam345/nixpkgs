@@ -11,7 +11,7 @@ with import <nixpkgs> {
 };
 let
   rustPlatform = makeRustPlatform {
-    cargo = rust-bin.nightly."2025-11-26".default.override {
+    cargo = rust-bin.nightly."2026-07-18".default.override {
       extensions = [
         "rust-std"
         "rust-src"
@@ -20,7 +20,7 @@ let
         "llvm-tools-preview"
       ];
     };
-    rustc = rust-bin.nightly."2025-11-26".default.override {
+    rustc = rust-bin.nightly."2026-07-18".default.override {
       extensions = [
         "rust-std"
         "rust-src"
