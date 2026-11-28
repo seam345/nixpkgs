@@ -85,7 +85,7 @@ rustPlatform.buildRustPackage {
       --set MUTEST_SEARCH_PATH "$out/lib" \
       --prefix PATH : ${
         lib.makeBinPath [
-          pkgs.rust-bin.nightly."2025-11-26".default
+          pkgs.rust-bin.nightly."2026-07-18".default
           pkgs.gcc
         ]
       }
